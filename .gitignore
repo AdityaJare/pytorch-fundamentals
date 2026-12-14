@@ -1,0 +1,13 @@
+﻿# data and big files
+data/
+*.csv
+*.pth
+*.pt
+*.onnx
+
+# environments and editor
+.vscode/
+myopencv1/
+__pycache__/
+.ipynb_checkpoints/
+runs/
